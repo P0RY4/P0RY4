@@ -9,12 +9,16 @@
 
 ### ⚔️ Arsenal
 
-```json
-{
-  "backend":     ["Laravel", "FastAPI", "Django"],
-  "mobile":      ["Flutter"],
-  "database":    ["MySQL", "MongoDB"],
-  "language":    ["Java", "Python", "PHP", "JS"],
-  "philosophy":  "No mercy for bugs."
-}
+```js
+const P0RY4 = {
+  class:      "Hellforged Developer",
+  backend:    ["Laravel", "FastAPI", "Django"],
+  mobile:     ["Flutter"],
+  database:   ["MySQL", "MongoDB"],
+  language:   ["Java"],
+  philosophy: "No shortcuts. No surrender.",
+  status:     "hell-mode: ON"
+};
 ```
+
+> *Forged in fire. Deployed in production.*
