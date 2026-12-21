@@ -6,11 +6,10 @@
   <img src="slogan-light.svg" alt="Slogan" width="700">
 </picture>
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<img align="right" src="eyes.svg" width="260" alt="Eye" />
+
 ### ⚔️ Arsenal
-  
+
 ```json
 {
   "backend":     ["Laravel", "FastAPI", "Django"],
@@ -20,10 +19,3 @@
   "philosophy":  "No mercy for bugs."
 }
 ```
-</td> 
-<td width="45%" valign="top" align="center">
-  <img src="eyes.svg" alt="Eyes" width="240" />
-</td> 
-</tr> 
-
-</table>
