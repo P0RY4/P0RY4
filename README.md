@@ -6,13 +6,7 @@
   <img src="slogan-light.svg" alt="Slogan" width="700">
 </picture>
 
-<details>
-  <summary>👁️ Show Character Eye</summary>
-  <br>
-  <p align="right">
-    <img src="eyes.svg" width="260" alt="Eye" />
-  </p>
-</details>
+<img align="right" src="eyes.svg" width="260" alt="Eye" />
 
 ### ⚔️ Arsenal
 
