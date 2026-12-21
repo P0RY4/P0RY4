@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44">
+  <text x="0" y="30" font-family="'Fira Code', 'Courier New', monospace" font-size="18" font-weight="600" fill="#f0f0f0">
+    I walked through hell and came back with fire in my veins.
+    <animate attributeName="opacity" values="1;0.75;1" dur="4s" repeatCount="indefinite"/>
+  </text>
+</svg>
