@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5C1A" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FF5C1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="280" height="200" fill="#050505"/>
+  <ellipse cx="140" cy="100" rx="130" ry="60" fill="url(#glow)"/>
+
+  <g>
+    <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.48;0.5;0.52;1" dur="5s" repeatCount="indefinite"/>
+
+    <path d="M 35 70 L 120 58" stroke="#FF5C1A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 245 70 L 160 58" stroke="#FF5C1A" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 40 100 Q 60 78 100 88 Q 130 95 130 100 Q 120 120 85 122 Q 50 120 40 100 Z" fill="#F5F5F5"/>
+    <ellipse cx="88" cy="103" rx="11" ry="14" fill="#050505"/>
+    <circle cx="84" cy="97" r="4" fill="#FF5C1A"/>
+
+    <path d="M 240 100 Q 220 78 180 88 Q 150 95 150 100 Q 160 120 195 122 Q 230 120 240 100 Z" fill="#F5F5F5"/>
+    <ellipse cx="192" cy="103" rx="11" ry="14" fill="#050505"/>
+    <circle cx="188" cy="97" r="4" fill="#FF5C1A"/>
+  </g>
+</svg>
