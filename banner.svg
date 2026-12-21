@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="95%" r="90%">
+      <stop offset="0%" stop-color="#4a0800"/>
+      <stop offset="30%" stop-color="#1a0000"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="fireOut" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FF0000"/>
+      <stop offset="55%" stop-color="#FF4500" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fireIn" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FF8800"/>
+      <stop offset="55%" stop-color="#FFDD00" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFF88" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00A5FF"/>
+      <stop offset="50%" stop-color="#F0FAFF"/>
+      <stop offset="100%" stop-color="#0070DD"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b1"/>
+      <feGaussianBlur stdDeviation="4" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <ellipse cx="640" cy="430" rx="920" ry="180" fill="#FF2200" opacity="0.4" filter="url(#bigGlow)"/>
+
+  <text x="640" y="200" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', Georgia, serif" font-size="88" font-weight="900" letter-spacing="14" fill="#FFD766" filter="url(#glow)">P0RY4</text>
+  <text x="640" y="200" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', Georgia, serif" font-size="88" font-weight="900" letter-spacing="14" fill="none" stroke="#FFB800" stroke-width="0.8" opacity="0.5">P0RY4</text>
+
+  <path fill="url(#fireOut)" opacity="0.7" d="M 0,400 L 0,330 Q 30,290 60,320 Q 90,240 130,300 Q 170,260 210,320 Q 250,270 290,320 Q 330,240 370,310 Q 410,270 450,320 Q 490,250 530,310 Q 570,270 610,320 Q 650,240 690,310 Q 730,270 770,320 Q 810,260 850,320 Q 890,240 930,310 Q 970,270 1010,320 Q 1050,260 1090,320 Q 1130,250 1170,310 Q 1210,280 1280,320 L 1280,400 Z">
+    <animate attributeName="d" dur="2s" repeatCount="indefinite"
+      values="M 0,400 L 0,330 Q 30,290 60,320 Q 90,240 130,300 Q 170,260 210,320 Q 250,270 290,320 Q 330,240 370,310 Q 410,270 450,320 Q 490,250 530,310 Q 570,270 610,320 Q 650,240 690,310 Q 730,270 770,320 Q 810,260 850,320 Q 890,240 930,310 Q 970,270 1010,320 Q 1050,260 1090,320 Q 1130,250 1170,310 Q 1210,280 1280,320 L 1280,400 Z;
+              M 0,400 L 0,310 Q 30,270 60,300 Q 90,220 130,280 Q 170,240 210,300 Q 250,250 290,300 Q 330,220 370,290 Q 410,250 450,300 Q 490,230 530,290 Q 570,250 610,300 Q 650,220 690,290 Q 730,250 770,300 Q 810,240 850,300 Q 890,220 930,290 Q 970,250 1010,300 Q 1050,240 1090,300 Q 1130,230 1170,290 Q 1210,260 1280,300 L 1280,400 Z;
+              M 0,400 L 0,330 Q 30,290 60,320 Q 90,240 130,300 Q 170,260 210,320 Q 250,270 290,320 Q 330,240 370,310 Q 410,270 450,320 Q 490,250 530,310 Q 570,270 610,320 Q 650,240 690,310 Q 730,270 770,320 Q 810,260 850,320 Q 890,240 930,310 Q 970,270 1010,320 Q 1050,260 1090,320 Q 1130,250 1170,310 Q 1210,280 1280,320 L 1280,400 Z"/>
+  </path>
+
+  <path fill="url(#fireIn)" opacity="0.9" d="M 0,400 L 0,365 Q 40,325 80,355 Q 120,285 160,345 Q 200,315 240,365 Q 280,295 320,355 Q 360,325 400,365 Q 440,295 480,355 Q 520,325 560,365 Q 600,285 640,345 Q 680,315 720,365 Q 760,295 800,355 Q 840,325 880,365 Q 920,295 960,355 Q 1000,325 1040,365 Q 1080,305 1120,355 Q 1160,325 1200,365 Q 1240,315 1280,355 L 1280,400 Z">
+    <animate attributeName="d" dur="1.3s" repeatCount="indefinite"
+      values="M 0,400 L 0,365 Q 40,325 80,355 Q 120,285 160,345 Q 200,315 240,365 Q 280,295 320,355 Q 360,325 400,365 Q 440,295 480,355 Q 520,325 560,365 Q 600,285 640,345 Q 680,315 720,365 Q 760,295 800,355 Q 840,325 880,365 Q 920,295 960,355 Q 1000,325 1040,365 Q 1080,305 1120,355 Q 1160,325 1200,365 Q 1240,315 1280,355 L 1280,400 Z;
+              M 0,400 L 0,355 Q 40,335 80,345 Q 120,305 160,335 Q 200,325 240,355 Q 280,315 320,345 Q 360,335 400,355 Q 440,315 480,345 Q 520,335 560,355 Q 600,305 640,335 Q 680,325 720,355 Q 760,315 800,345 Q 840,335 880,355 Q 920,315 960,345 Q 1000,335 1040,355 Q 1080,315 1120,345 Q 1160,335 1200,355 Q 1240,335 1280,345 L 1280,400 Z;
+              M 0,400 L 0,365 Q 40,325 80,355 Q 120,285 160,345 Q 200,315 240,365 Q 280,295 320,355 Q 360,325 400,365 Q 440,295 480,355 Q 520,325 560,365 Q 600,285 640,345 Q 680,315 720,365 Q 760,295 800,355 Q 840,325 880,365 Q 920,295 960,355 Q 1000,325 1040,365 Q 1080,305 1120,355 Q 1160,325 1200,365 Q 1240,315 1280,355 L 1280,400 Z"/>
+  </path>
+
+  <g fill="#FFCC44">
+    <circle cx="140" cy="360" r="2.5"><animate attributeName="cy" values="400;40" dur="4s" repeatCount="indefinite"/><animate attributeName="cx" values="140;170;120;140" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="360" r="2"><animate attributeName="cy" values="400;60" dur="4.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="cx" values="340;370;320;340" dur="4.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="4.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="360" r="2.5"><animate attributeName="cy" values="400;50" dur="5.2s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cx" values="520;550;500;520" dur="5.2s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="5.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="360" r="2"><animate attributeName="cy" values="400;30" dur="3.7s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="cx" values="700;730;680;700" dur="3.7s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="3.7s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="870" cy="360" r="2.5"><animate attributeName="cy" values="400;70" dur="4.5s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="cx" values="870;900;850;870" dur="4.5s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="4.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="360" r="2"><animate attributeName="cy" values="400;50" dur="5.5s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="cx" values="1050;1080;1030;1050" dur="5.5s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="5.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="rotate(30 1140 310)">
+    <path d="M 1280,270 L 1230,270 Q 1210,268 1190,275 Q 1170,270 1150,276 Q 1130,270 1110,278 Q 1090,278 1078,295 Q 1070,315 1078,338 Q 1090,352 1120,352 Q 1155,354 1190,348 Q 1225,340 1250,320 L 1280,308 Z" fill="#060606"/>
+    <rect x="1055" y="248" width="20" height="124" rx="4" fill="#0a0a0a"/>
+    <rect x="1059" y="248" width="4" height="124" fill="#2a2a2a"/>
+    <path d="M 1055,300 L 550,307 L 525,310 L 550,313 L 1055,320 Z" fill="url(#blade)" filter="url(#bigGlow)"/>
+    <path d="M 1055,306 L 555,308 L 540,310 L 555,312 L 1055,314 Z" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+
+  <path fill="url(#fireIn)" opacity="0.7" d="M 1050,400 Q 1080,330 1120,370 Q 1160,340 1200,380 Q 1240,360 1280,390 L 1280,400 Z">
+    <animate attributeName="d" dur="1.6s" repeatCount="indefinite"
+      values="M 1050,400 Q 1080,330 1120,370 Q 1160,340 1200,380 Q 1240,360 1280,390 L 1280,400 Z;
+              M 1050,400 Q 1070,340 1110,360 Q 1170,350 1210,370 Q 1250,340 1280,380 L 1280,400 Z;
+              M 1050,400 Q 1080,330 1120,370 Q 1160,340 1200,380 Q 1240,360 1280,390 L 1280,400 Z"/>
+  </path>
+</svg>
