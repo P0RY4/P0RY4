@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1728" height="576">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1728" height="576" viewBox="0 0 1728 576">
 <defs>
   <filter id="flameAnim" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.008 0.016" numOctaves="3" seed="7" result="noise">
-      <animate attributeName="baseFrequency" dur="14s" repeatCount="indefinite"
-        values="0.008 0.016;0.010 0.022;0.009 0.019;0.012 0.026;0.008 0.016"/>
+
+    <feTurbulence type="fractalNoise" baseFrequency="0.005 0.012" numOctaves="3" seed="7" result="noise">
+      <animate attributeName="baseFrequency" dur="20s" repeatCount="indefinite"
+        values="0.005 0.012;0.007 0.016;0.006 0.013;0.008 0.018;0.005 0.012"/>
     </feTurbulence>
 
-    <feDisplacementMap in="SourceGraphic" in2="noise" scale="9"
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="8"
       xChannelSelector="R" yChannelSelector="G">
-      <animate attributeName="scale" dur="7s" repeatCount="indefinite"
-        values="8;11;9;12;8"/>
+      <animate attributeName="scale" dur="10s" repeatCount="indefinite"
+        values="7;10;8;11;7"/>
     </feDisplacementMap>
   </filter>
 
