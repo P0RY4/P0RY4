@@ -24,6 +24,7 @@
 <table>
 <tr>
 <td valign="top">
+  
 ```json
 {
   "backend": ["Laravel", "FastAPI", "Django"],
@@ -32,7 +33,9 @@
   "lang":    ["Java"]
 }
 ```
+
 </td> <td valign="top">
+  
 ```js
 const p = {
   name:     "Pourya",
