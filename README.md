@@ -15,7 +15,7 @@
   "backend":     ["Laravel", "FastAPI", "Django"],
   "mobile":      ["Flutter"],
   "database":    ["MySQL", "MongoDB"],
-  "language":    ["Java"],
+  "language":    ["Java", "PHP", "JS", "Dart", "Python"],
   "philosophy":  "No mercy for bugs."
 }
 ```
