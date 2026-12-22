@@ -6,7 +6,7 @@
   <img src="slogan-light.svg" alt="Slogan" width="700">
 </picture>
 
-<img align="right" src="eyes.svg" width="260" alt="Eye" />
+<!-- <img align="right" src="eyes.svg" width="260" alt="Eye" /> -->
 
 ### ⚔️ Arsenal
 
@@ -19,3 +19,26 @@
   "philosophy":  "No mercy for bugs."
 }
 ```
+```html
+<table>
+<tr>
+<td valign="top">
+
+```json
+{
+  "backend": ["Laravel", "FastAPI", "Django"],
+  "mobile":  ["Flutter"],
+  "db":      ["MySQL", "MongoDB"],
+  "lang":    ["Java"]
+}
+</td> <td valign="top">
+js
+const p = {
+  name:     "Pourya",
+  age:      23,
+  city:     "Hamedan, Iran",
+  role:     "Backend & Mobile Dev",
+  status:   "hell-mode: ON",
+  mission:  "Build what shouldn't exist"
+};
+</td> </tr> </table> ```
