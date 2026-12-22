@@ -9,7 +9,10 @@
 <!-- <img align="right" src="eyes.svg" width="260" alt="Eye" /> -->
 
 ### ⚔️ Arsenal
-
+<table>
+<tr>
+<td valign="top">
+  
 ```json
 {
   "backend":     ["Laravel", "FastAPI", "Django"],
@@ -20,27 +23,14 @@
 }
 ```
 
-
-<table>
-<tr>
-<td valign="top">
-  
-```json
-{
-  "backend": ["Laravel", "FastAPI", "Django"],
-  "mobile":  ["Flutter"],
-  "db":      ["MySQL", "MongoDB"],
-  "lang":    ["Java"]
-}
-```
-
 </td> <td valign="top">
   
 ```js
-const p = {
+const warrior = {
   name:     "Pourya",
   age:      23,
   city:     "Hamedan, Iran",
+  language: "English, Persian"
   role:     "Backend & Mobile Dev",
   status:   "hell-mode: ON",
   mission:  "Build what shouldn't exist"
