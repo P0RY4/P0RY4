@@ -19,11 +19,11 @@
   "philosophy":  "No mercy for bugs."
 }
 ```
-```html
+
+
 <table>
 <tr>
 <td valign="top">
-
 ```json
 {
   "backend": ["Laravel", "FastAPI", "Django"],
@@ -31,8 +31,9 @@
   "db":      ["MySQL", "MongoDB"],
   "lang":    ["Java"]
 }
+```
 </td> <td valign="top">
-js
+```js
 const p = {
   name:     "Pourya",
   age:      23,
@@ -41,4 +42,6 @@ const p = {
   status:   "hell-mode: ON",
   mission:  "Build what shouldn't exist"
 };
-</td> </tr> </table> ```
+```
+</td> </tr> </table> 
+
